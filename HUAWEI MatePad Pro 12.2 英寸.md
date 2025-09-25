@@ -5,19 +5,20 @@
 
 ## 颜色
 
-砚黑，宣白，飞天青   
-![HUAWEI MatePad Pro 12.2 英寸图片展示](https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/tablets/matepad-pro-12-2-2025/specs/black.png)
+砚黑   
+![砚黑](https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/tablets/matepad-pro-12-2-2025/specs/black.png)   
+宣白   
+![宣白](https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/tablets/matepad-pro-12-2-2025/specs/white.png)   
+飞天青   
+![飞天青](https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/tablets/matepad-pro-12-2-2025/specs/green.png)   
 
 ## 尺寸与重量
 
 **高度**：182.53mm   
 **宽度**：271.25 mm   
 **厚度**：5.5 mm    
-
   *数据来源于华为实验室。实际尺寸依配置、制造工艺、测量方法的不同可能有所差异。   
-
 **重量**：约 508 g（含电池）   
-
   *数据来源于华为实验室。⁠不同版本型号重量有所差异，其中 HUAWEI MatePad Pro 12.2 英寸柔光版型号重量约为 512 g（含电池）。实际重量、厚度依配置、制造工艺、测量方法的不同可能有所差异⁠。
 
 ## 屏幕
@@ -31,11 +32,8 @@
 **色彩**：10.7 亿色，P3 广色域
 
   *显示屏采用圆角设计，按照标准矩形测量时，屏幕的对角线长度是 12.2 英寸（实际可视区域略小）。   
-
   **HUAWEI MatePad Pro 12.2 英寸 2025 柔光版采用双层 OLED 云晰柔光屏，HUAWEI MatePad Pro 12.2 英寸。2025 采用双层 OLED 全面屏。云晰柔光屏是华为对平板屏幕设计的定义，屏幕形成漫反射，减轻灯光、阳光等光照的影响，让屏幕观感更舒适；不同使用条件、环境下体验可能略有差异，请以实际为⁠⁠准⁠。   
-
   ***数据来源于华为实验室，测量数据标准以屏幕显示区域对整机前面板面积计算屏占比。请以实物为准。   
-
   ****2000 nits 为峰值亮度，数据来源于华为实验室。不同环境或内容下屏幕亮度不同，请以实际体验为准。
 
 ## 操作系统
@@ -72,7 +70,6 @@ HarmonyOS 5.0
 800 万像素广角摄像头（F2.0 光圈，固定焦距）
 
   *不同拍照模式的照片像素可能有差异，请以实际为准。  
-
   **不同拍摄模式的视频像素可能有差异，请以实际为准。
 
 ## 电池
